@@ -1,0 +1,7 @@
+[Unit]
+Description=Restic multi-cloud backup (user service)
+
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=%h/multi-cloud-backup/scripts/multicloud-backup.sh backup
